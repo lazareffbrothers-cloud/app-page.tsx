@@ -1,0 +1,5 @@
+export const metadata = {
+  title: "Chasseurs de Têtes Hôtellerie & Restauration | Lazareff Brothers",
+  description:
+    "Lazareff Brothers est un cabinet de chasseurs de têtes spécialisé en hôtellerie et restauration en Suisse. Profils hors marché, recrutement confidentiel et candidats qualifiés sous 72h.",
+}
